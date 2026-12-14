@@ -14,6 +14,7 @@ Vďaka tomu je v histórii vždy vidieť, čo je od lektora a čo moje.
 | Úloha | Zadanie | Riešenie | Deadline | Stav |
 |:--|:--|:--|:--|:--|
 | 1 | Python skript: LLM API + nástroj, výsledok späť do LLM | [`domaci_ukoly/ukol_01_llm_tools`](domaci_ukoly/ukol_01_llm_tools) | 27. 11. 2026 | hotové |
+| 2 | Nastavenie kódovacieho agenta: MCP, skilly, subagenti, bez pluginov | [`domaci_ukoly/ukol_02_coding_agent`](domaci_ukoly/ukol_02_coding_agent) | 15. 12. 2026 | hotové |
 
 ## Lekcie
 
